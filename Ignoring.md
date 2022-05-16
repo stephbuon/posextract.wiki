@@ -15,3 +15,15 @@ We-inject-it
 We-inject-into-vein 
 Macrobiotic-synthesize-carbohydrates
 Macrobiotic-synthesize-avids
+
+
+
+
+
+python -m posextractor.posextract "Which car did you say that Mary wanted to buy" output.csv
+
+The sentence "Which car did you say that Mary wanted to buy" features leftward syntactic movement, where the object "car" comes before subjects and objects.
+
+We should extract "mary wanted car"
+
+The head of the subject "Mary" is the verb is "wanted," and the head of the object car is also "wanted."
