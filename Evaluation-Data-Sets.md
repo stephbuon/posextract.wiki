@@ -1,5 +1,5 @@
 
-[Root Folder](https://drive.google.com/drive/folders/1SaOQvHSX3zQP-hIZUQC-_SEDKwMKLV7y?usp=sharing)
+From this page you can access the [Root Folder](https://drive.google.com/drive/folders/1SaOQvHSX3zQP-hIZUQC-_SEDKwMKLV7y?usp=sharing), which contains folders for the Hansard and the Wikipedia data sets, or you can access each file individually (as shown below). 
 
 ### Hansard
 
