@@ -10,7 +10,7 @@
 
 ### Wikipedia
 
-- test
--
--
--
+- [random](https://docs.google.com/spreadsheets/d/12yPbJ_Km0wkYXCSwcxbQ24OjuKoiBuW5gMztahriH8A/edit?usp=sharing)
+- [compound, complex, compound-complex](https://docs.google.com/spreadsheets/d/1DyfpjoMngtLP8X4ewsXtFNIU_Olb2_EKmeOHk6spoYo/edit?usp=sharing)
+- [leftward movement (without wh-fronting)](https://docs.google.com/spreadsheets/d/1XDurU6gNxriXktazbnk-k25sYPyzZXBFs7dUmuxIwG8/edit?usp=sharing)
+- [interrogative]()
