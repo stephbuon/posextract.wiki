@@ -18,3 +18,7 @@ Extract the item before "which" (do this with a regex)
 
     which put for treaty -> "project-which-put-for-new-treaty"
     which put by Government -> "project-which-put-by-australian-government"
+
+C) Why does "weve" get broken into "we ve"? Is that spaCy or us?
+
+In considering the provisions of this Bill, he would weve for a moment the dispute about the value of Bank-notes, and would ask the gentlemen opposite whether they would not admit that it was at least possible that Bank-notes might be depreciated; that their real value might sink below their nominal?
